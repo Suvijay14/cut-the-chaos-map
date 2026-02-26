@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fix typo in PDF: #f0f9l -> #f0f9ff for unread notification bg */
+:root {
+  --unread-bg: #f0f9ff;
+}
+
+body {
+  @apply antialiased text-text-primary bg-light-bg;
+}
+
+/* Skip to main content for accessibility */
+.skip-link {
+  @apply absolute -top-full left-4 z-[100] bg-teal text-white px-4 py-2 rounded focus:top-4 transition-all duration-200;
+}
